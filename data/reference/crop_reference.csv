@@ -1,0 +1,125 @@
+crop_name,crop_group,production_unit,to_tonnes_factor,is_aggregate,max_plausible_yield_t_ha
+Apple,fruit,tonnes,1,false,40
+Arcanut (Processed),plantation,tonnes,1,false,6
+Arecanut,plantation,tonnes,1,false,6
+Arhar/Tur,pulse,tonnes,1,false,4
+Ash Gourd,vegetable,tonnes,1,false,60
+Atcanut (Raw),plantation,tonnes,1,false,12
+Bajra,cereal,tonnes,1,false,5
+Banana,fruit,tonnes,1,false,100
+Barley,cereal,tonnes,1,false,6
+Bean,pulse,tonnes,1,false,4
+Beans & Mutter(Vegetable),vegetable,tonnes,1,false,60
+Beet Root,vegetable,tonnes,1,false,60
+Ber,fruit,tonnes,1,false,40
+Bhindi,vegetable,tonnes,1,false,60
+Bitter Gourd,vegetable,tonnes,1,false,60
+Black pepper,plantation,tonnes,1,false,4
+Blackgram,pulse,tonnes,1,false,3
+Bottle Gourd,vegetable,tonnes,1,false,60
+Brinjal,vegetable,tonnes,1,false,60
+Cabbage,vegetable,tonnes,1,false,80
+Cardamom,plantation,tonnes,1,false,2
+Carrot,vegetable,tonnes,1,false,60
+Cashewnut,plantation,tonnes,1,false,3
+Cashewnut Processed,plantation,tonnes,1,false,3
+Cashewnut Raw,plantation,tonnes,1,false,3
+Castor seed,oilseed,tonnes,1,false,5
+Cauliflower,vegetable,tonnes,1,false,60
+Citrus Fruit,fruit,tonnes,1,false,40
+Coconut,plantation,nuts_mixed,,false,
+Coffee,plantation,tonnes,1,false,4
+Colocosia,vegetable,tonnes,1,false,60
+Cond-spcs other,spice,tonnes,1,false,5
+Coriander,spice,tonnes,1,false,4
+Cotton(lint),fibre,bales_170kg,0.17,false,3
+Cowpea(Lobia),pulse,tonnes,1,false,4
+Cucumber,vegetable,tonnes,1,false,60
+Drum Stick,vegetable,tonnes,1,false,60
+Dry chillies,spice,tonnes,1,false,8
+Dry ginger,spice,tonnes,1,false,10
+Garlic,spice,tonnes,1,false,20
+Ginger,spice,tonnes,1,false,40
+Gram,pulse,tonnes,1,false,4
+Grapes,fruit,tonnes,1,false,60
+Groundnut,oilseed,tonnes,1,false,6
+Guar seed,pulse,tonnes,1,false,3
+Horse-gram,pulse,tonnes,1,false,3
+Jack Fruit,fruit,tonnes,1,false,60
+Jobster,cereal,tonnes,1,false,4
+Jowar,cereal,tonnes,1,false,6
+Jute,fibre,bales_180kg,0.18,false,5
+Jute & mesta,fibre,bales_180kg,0.18,false,5
+Kapas,fibre,tonnes,1,false,6
+Khesari,pulse,tonnes,1,false,3
+Korra,cereal,tonnes,1,false,4
+Lab-Lab,vegetable,tonnes,1,false,60
+Lemon,fruit,tonnes,1,false,40
+Lentil,pulse,tonnes,1,false,3
+Linseed,oilseed,tonnes,1,false,3
+Litchi,fruit,tonnes,1,false,30
+Maize,cereal,tonnes,1,false,12
+Mango,fruit,tonnes,1,false,30
+Masoor,pulse,tonnes,1,false,3
+Mesta,fibre,bales_180kg,0.18,false,5
+Moong(Green Gram),pulse,tonnes,1,false,3
+Moth,pulse,tonnes,1,false,3
+Niger seed,oilseed,tonnes,1,false,2
+Oilseeds total,aggregate,tonnes,1,true,
+Onion,vegetable,tonnes,1,false,60
+Orange,fruit,tonnes,1,false,40
+Other Cereals & Millets,cereal,tonnes,1,false,5
+Other Citrus Fruit,fruit,tonnes,1,false,40
+Other Dry Fruit,fruit,tonnes,1,false,20
+other fibres,fibre,tonnes,1,false,5
+Other Fresh Fruits,fruit,tonnes,1,false,60
+Other Kharif pulses,pulse,tonnes,1,false,3
+other misc. pulses,pulse,tonnes,1,false,3
+other oilseeds,oilseed,tonnes,1,false,4
+Other Rabi pulses,pulse,tonnes,1,false,3
+Other Vegetables,vegetable,tonnes,1,false,60
+Paddy,cereal,tonnes,1,false,12
+Papaya,fruit,tonnes,1,false,150
+Peach,fruit,tonnes,1,false,40
+Pear,fruit,tonnes,1,false,40
+Peas & beans (Pulses),pulse,tonnes,1,false,5
+Peas (vegetable),vegetable,tonnes,1,false,60
+Perilla,oilseed,tonnes,1,false,2
+Pineapple,fruit,tonnes,1,false,80
+Plums,fruit,tonnes,1,false,40
+Pome Fruit,fruit,tonnes,1,false,60
+Pome Granet,fruit,tonnes,1,false,40
+Potato,vegetable,tonnes,1,false,60
+Pulses total,aggregate,tonnes,1,true,
+Pump Kin,vegetable,tonnes,1,false,60
+Ragi,cereal,tonnes,1,false,6
+Rajmash Kholar,pulse,tonnes,1,false,4
+Rapeseed &Mustard,oilseed,tonnes,1,false,4
+Redish,vegetable,tonnes,1,false,60
+Ribed Guard,vegetable,tonnes,1,false,60
+Rice,cereal,tonnes,1,false,8
+Ricebean (nagadal),pulse,tonnes,1,false,3
+Rubber,plantation,tonnes,1,false,4
+Safflower,oilseed,tonnes,1,false,3
+Samai,cereal,tonnes,1,false,4
+Sannhamp,fibre,tonnes,1,false,5
+Sapota,fruit,tonnes,1,false,40
+Sesamum,oilseed,tonnes,1,false,2.5
+Small millets,cereal,tonnes,1,false,4
+Snak Guard,vegetable,tonnes,1,false,60
+Soyabean,oilseed,tonnes,1,false,5
+Sugarcane,sugar,tonnes,1,false,250
+Sunflower,oilseed,tonnes,1,false,4
+Sweet potato,vegetable,tonnes,1,false,40
+Tapioca,vegetable,tonnes,1,false,80
+Tea,plantation,tonnes,1,false,6
+Tobacco,plantation,tonnes,1,false,6
+Tomato,vegetable,tonnes,1,false,80
+Total foodgrain,aggregate,tonnes,1,true,
+Turmeric,spice,tonnes,1,false,15
+Turnip,vegetable,tonnes,1,false,60
+Urad,pulse,tonnes,1,false,3
+Varagu,cereal,tonnes,1,false,4
+Water Melon,vegetable,tonnes,1,false,80
+Wheat,cereal,tonnes,1,false,8
+Yam,vegetable,tonnes,1,false,60
