@@ -60,8 +60,8 @@ Errors come in whole state-crop-year batches, which points to the partner's expo
 | KARNATAKA | Peas & beans (Pulses) | 2011 | 48 | 55.00 | 8.90 |
 | KARNATAKA | Peas & beans (Pulses) | 2005 | 39 | 34.00 | 6.10 |
 | KARNATAKA | Peas & beans (Pulses) | 1998 | 35 | 28.00 | 9.20 |
-| TAMIL NADU | Sugarcane | 1997 | 27 | 6,826.00 | 1,077.80 |
 | TAMIL NADU | Guar seed | 1999 | 27 | 8,926.00 | 10.40 |
+| TAMIL NADU | Sugarcane | 1997 | 27 | 6,826.00 | 1,077.80 |
 | UTTAR PRADESH | Tobacco | 2003 | 24 | 24.00 | 7.40 |
 | UTTAR PRADESH | Tobacco | 1998 | 24 | 120.00 | 6.30 |
 | MAHARASHTRA | Cotton(lint) | 1997 | 23 | 829.00 | 10.00 |
@@ -202,7 +202,7 @@ Examples:
 | MADHYA PRADESH | SIDHI | Cotton(lint) | KHARIF | 2005 | 1.00 |  | bales_170kg |  | 122900 |
 | MADHYA PRADESH | SIDHI | Other Rabi pulses | RABI | 2006 | 1.00 |  | tonnes |  | 122942 |
 | MADHYA PRADESH | SIDHI | Ragi | KHARIF | 2007 | 2.00 |  | tonnes |  | 122962 |
-| MADHYA PRADESH | SIDHI | Cowpea(Lobia) | RABI | 2009 | 1.00 |  | tonnes |  | 123018 |
+| WEST BENGAL | PURULIA | Khesari | RABI | 2008 | 2.00 |  | tonnes |  | 245867 |
 
 ### C07 non_negative: pass, 0 failing
 
@@ -220,11 +220,11 @@ Examples:
 
 | state_name | district_name | crop_name | production_unit | crop_year | production_value |
 |---|---|---|---|---|---|
-| MADHYA PRADESH | SIDHI | Cotton(lint) | bales_170kg | 2005 |  |
-| MADHYA PRADESH | SIDHI | Jute | bales_180kg | 2006 | 1,144.00 |
-| MADHYA PRADESH | SIDHI | Mesta | bales_180kg | 2006 | 57.00 |
-| MADHYA PRADESH | SIDHI | Mesta | bales_180kg | 2009 | 1.00 |
-| MADHYA PRADESH | SIDHI | Mesta | bales_180kg | 2010 | 2.00 |
+| WEST BENGAL | PURULIA | Cotton(lint) | bales_170kg | 2006 | 7.00 |
+| WEST BENGAL | PURULIA | Mesta | bales_180kg | 2006 | 596.00 |
+| WEST BENGAL | PURULIA | Coconut | nuts_mixed | 2006 | 365,000.00 |
+| WEST BENGAL | PURULIA | Cotton(lint) | bales_170kg | 2007 | 2,160.00 |
+| WEST BENGAL | PURULIA | Mesta | bales_180kg | 2007 | 27.00 |
 
 ### C09 whole_year_vs_seasonal: warn, 792 failing
 
@@ -236,11 +236,11 @@ Examples:
 
 | state_name | district_name | crop_name | season_code | crop_year | area_ha | production_value | production_unit | yield_t_ha | source_line |
 |---|---|---|---|---|---|---|---|---|---|
-| MAHARASHTRA | AHMEDNAGAR | Sugarcane | KHARIF | 2008 | 77,500.00 | 5,564,800.00 | tonnes | 71.80 | 125526 |
-| MAHARASHTRA | AHMEDNAGAR | Sugarcane | WHOLE_YEAR | 2008 | 77,500.00 | 5,564,800.00 | tonnes | 71.80 | 125538 |
-| MAHARASHTRA | AKOLA | Sugarcane | KHARIF | 2008 | 200.00 | 9,000.00 | tonnes | 45.00 | 125932 |
-| MAHARASHTRA | AKOLA | Sugarcane | WHOLE_YEAR | 2008 | 200.00 | 9,000.00 | tonnes | 45.00 | 125942 |
-| MAHARASHTRA | AMRAVATI | Sugarcane | KHARIF | 2008 | 800.00 | 44,500.00 | tonnes | 55.62 | 126313 |
+| ANDHRA PRADESH | ANANTAPUR | Cashewnut | KHARIF | 2013 | 9.00 | 3.00 | tonnes | 0.33 | 863 |
+| ANDHRA PRADESH | ANANTAPUR | Castor seed | KHARIF | 2013 | 11,416.00 | 5,366.00 | tonnes | 0.47 | 864 |
+| ANDHRA PRADESH | ANANTAPUR | Linseed | KHARIF | 2013 | 7.00 | 3.00 | tonnes | 0.43 | 873 |
+| ANDHRA PRADESH | ANANTAPUR | Castor seed | RABI | 2013 | 31.00 | 15.00 | tonnes | 0.48 | 896 |
+| ANDHRA PRADESH | ANANTAPUR | Coriander | RABI | 2013 | 1,971.00 | 1,234.00 | tonnes | 0.63 | 897 |
 
 ### C10 zero_production_batches: warn, 3,097 failing
 
