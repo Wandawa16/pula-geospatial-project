@@ -1,0 +1,41 @@
+state_name,crop_district,boundary_district,note
+ANDHRA PRADESH,KADAPA,Kadapa(YSR),official name carries the YSR suffix
+ANDHRA PRADESH,SPSR NELLORE,Sri Potti Sriramulu Nellore,abbreviation
+ASSAM,KAMRUP METRO,Kamrup Metropolitan,abbreviation
+ASSAM,KARBI ANGLONG,Karbi Anglong East;Karbi Anglong West,split in 2016: children dissolved back into the parent
+CHHATTISGARH,DANTEWADA,Dakshin Bastar Dantewada,prefix in official name
+CHHATTISGARH,KANKER,Uttar Bastar Kanker,prefix in official name
+CHHATTISGARH,KOREA,Koriya,spelling (fuzzy would have picked Korba: wrong)
+GUJARAT,DANG,The Dangs,article
+JAMMU AND KASHMIR,SHOPIAN,Shupiyan,spelling
+JHARKHAND,EAST SINGHBUM,Purbi Singhbhum,East = Purbi; source typo SINGHBUM
+JHARKHAND,WEST SINGHBHUM,Pashchimi Singhbhum,West = Pashchimi
+KARNATAKA,BENGALURU URBAN,Bangalore,renamed Bengaluru 2014; boundary keeps old name
+MADHYA PRADESH,AGAR MALWA,Agar,official short name
+MADHYA PRADESH,KHANDWA,Khandwa (East Nimar),alternate name in brackets
+MADHYA PRADESH,KHARGONE,Khargone (West Nimar),alternate name in brackets
+MADHYA PRADESH,NARSINGHPUR,Narsimhapur,spelling
+MAHARASHTRA,RAIGAD,Raigarh,spelling (the Maharashtra Raigarh; matched within state)
+ODISHA,BOUDH,Baudh,spelling
+ODISHA,DEOGARH,Debagarh,spelling
+ODISHA,SONEPUR,Subarnapur,official name
+PUDUCHERRY,PONDICHERRY,Puducherry,renamed 2006
+PUNJAB,NAWANSHAHR,Shahid Bhagat Singh Nagar,renamed 2008
+PUNJAB,S.A.S NAGAR,Sahibzada Ajit Singh Nagar,abbreviation (Mohali)
+RAJASTHAN,DHOLPUR,Dhaulpur,spelling
+TAMIL NADU,TUTICORIN,Thoothukkudi,renamed
+TELANGANA,WARANGAL,Warangal (R);Warangal (U),split in 2016: children dissolved back into the parent
+TRIPURA,SEPAHIJALA,Sipahijula,spelling
+UTTAR PRADESH,AMROHA,Jyotiba Phule Nagar,boundary uses the former name
+UTTAR PRADESH,HATHRAS,Mahamaya Nagar,boundary uses the former name
+UTTAR PRADESH,KASGANJ,Kanshiram Nagar,boundary uses the former name
+UTTAR PRADESH,SANT RAVIDAS NAGAR,Sant Ravidas Nagar (Bhadohi),alternate name in brackets
+UTTARAKHAND,PAURI GARHWAL,Garhwal,official name
+WEST BENGAL,24 PARAGANAS NORTH,North Twenty Four Parganas,word order + number spelled out
+WEST BENGAL,24 PARAGANAS SOUTH,South Twenty Four Parganas,word order + number spelled out
+WEST BENGAL,COOCHBEHAR,Koch Bihar,spelling
+WEST BENGAL,DINAJPUR DAKSHIN,Dakshin Dinajpur,word order
+WEST BENGAL,DINAJPUR UTTAR,Uttar Dinajpur,word order
+WEST BENGAL,HOWRAH,Haora,spelling
+WEST BENGAL,MEDINIPUR EAST,Purba Medinipur,word order; East = Purba
+WEST BENGAL,MEDINIPUR WEST,Paschim Medinipur,word order; West = Paschim (Jhargram carved out 2017 is NOT included: see report)
