@@ -12,10 +12,7 @@ pip install -r requirements.txt
 python run_pipeline.py
 ```
 
-**One manual step, done once:** Kaggle needs a login, so the crop file can't be downloaded anonymously.
-Download `crop_production.csv` from <https://www.kaggle.com/datasets/abhinand05/crop-production-in-india> and put it in `data/raw/`.
-(If the `kaggle` CLI is installed with a token in `~/.kaggle/kaggle.json`, the pipeline downloads it itself.)
-The boundary files are fetched automatically from the geoBoundaries API into `data/boundaries/` on the first run.
+
 
 The pipeline runs in under 10 seconds and writes:
 
