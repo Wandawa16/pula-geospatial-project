@@ -1,0 +1,26 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area,Production
+Andhra Pradesh,ANANTAPUR,2009,Kharif     ,Rice,1000,2550
+Andhra Pradesh,ANANTAPUR,2010,Kharif     ,Rice,1000,2500
+Andhra Pradesh,ANANTAPUR,2011,Kharif     ,Rice,1000,2600
+Andhra Pradesh,ANANTAPUR,2012,Kharif     ,Rice,1000,2400
+Andhra Pradesh,ANANTAPUR,2013,Kharif     ,Rice,1000,2500
+Andhra Pradesh,ANANTAPUR,2014,Kharif     ,Rice,1000,250000
+Andhra Pradesh,ANANTAPUR,2015,Kharif     ,Rice,1000,300
+Andhra Pradesh,ANANTAPUR,2010,Whole Year ,Rice,1500,3000
+Andhra Pradesh,ANANTAPUR,2010,Whole Year ,Coconut ,10,50000
+Andhra Pradesh,ANANTAPUR,2010,Kharif     ,Cotton(lint),100,300
+Andhra Pradesh,ANANTAPUR,2010,Kharif     ,Total foodgrain,1000,2500
+Andhra Pradesh, ANANTAPUR ,2010,Rabi       ,Wheat,0,50
+Andhra Pradesh,ANANTAPUR,2010,Rabi       ,Rice,200,
+Andhra Pradesh,KURNOOL,2010,Kharif     ,Rice,500,0
+Andhra Pradesh,KURNOOL,2011,Kharif     ,Rice,500,1000
+Andhra Pradesh,KURNOOL,2012,Kharif     ,Rice,500,1000
+Andhra Pradesh,KURNOOL,2013,Kharif     ,Rice,500,1000
+Andhra Pradesh,KURNOOL,2014,Kharif     ,Rice,500,1000
+Andhra Pradesh,KURNOOL,2010,Kharif     ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2010,Rabi       ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2010,Summer     ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2010,Autumn     ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2010,Winter     ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2011,Rabi       ,Maize,500,1000
+Andhra Pradesh,KURNOOL,2012,Rabi       ,Maize,500,1000

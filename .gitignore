@@ -1,0 +1,11 @@
+# Raw deliveries are never committed (fetched by src/ingestion.py)
+data/raw/*
+data/boundaries/*
+!data/raw/.gitkeep
+!data/boundaries/.gitkeep
+# Built artefacts
+warehouse/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
