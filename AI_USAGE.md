@@ -2,7 +2,7 @@
 
 **Tool:** Claude (Anthropic), used as a coding support and review tool throughout the assignment.
 
-I primarily developed and implemented the project myself, using Claude as a supplementary tool whenever I needed assistance. I used it to review existing code, identify potential errors, improve code quality, troubleshoot bugs, explain technical concepts and suggest alternative approaches where necessary.
+I primarily developed and implemented the project , using Claude as a supplementary tool whenever I needed assistance. I used it to review existing code, identify potential errors, improve code quality, troubleshoot bugs, explain technical concepts and suggest alternative approaches where necessary.
 
 Rather than relying on AI to generate the entire solution, I worked through the assignment step by step, writing and modifying the code, executing it locally in Jupyter, examining the outputs and using Claude to help investigate issues or improve particular implementations.
 
